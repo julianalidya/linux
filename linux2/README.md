@@ -1,6 +1,7 @@
 # Linux 2 Course Notes
 
-National Quemoy University · Fall 2026 · September 8–December 22
+National Quemoy University · Fall 2026
+林小蓮 111210552 資工四
 
 These notes follow the Tuesday class schedule, starting on September 8. Weekly topics come from the Telegram class export. Review exercises expand on the topics from that week. The export covers classes through December 15 and contains paths to the original classroom photos. The Final Exam section covers Weeks 15–16 and records what I completed in the first session.
 
