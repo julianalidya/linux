@@ -490,31 +490,25 @@ The screenshots below are from my prep and exam sessions. I hid my student ID an
 
 I set the hostname inside Ubuntu and checked it with `hostnamectl --static`. From Windows PowerShell, I tested SSH through the VM's forwarded port 2222. I ran `whoami` and `hostname` with both password and key authentication, then used `scp` to upload a test file. The transfer showed 100%.
 
-<details>
 <summary>Tasks 1–2 · Ubuntu hostname, SSH, and SCP</summary>
 
 ![Ubuntu terminal showing set-hostname and hostnamectl --static](assets/final-ubuntu-hostname.png)
 
 ![PowerShell showing password login, key login, and an SCP transfer at 100 percent](assets/final-ssh-and-scp.png)
 
-</details>
 
 For Apache, PHP, and MySQL, I first opened the PHP test page and saw PHP 8.3.6. I then opened `mysql-demo.php` and checked that it displayed my student record from MySQL.
 
-<details>
 <summary>Task 3 · PHP and the page that reads from MySQL</summary>
 
 ![Local PHP page showing PHP version 8.3.6](assets/final-php-version.png)
 
 ![The MySQL demo page displaying a student record](assets/final-mysql-page.png)
 
-</details>
-
 ### ngrok, TigerVNC, and NFS
 
 I used ngrok to open my local test page in a browser. For TigerVNC, I started display `:2` and checked the session list for port 5902. During NFS prep, I mounted the local export, checked the mount with `findmnt`, and read the test file from the mounted directory.
 
-<details>
 <summary>Tasks 4–6 · Browser page, VNC session, and NFS mount</summary>
 
 ![My ngrok test page in the browser](assets/final-ngrok-page.png)
@@ -523,18 +517,13 @@ I used ngrok to open my local test page in a browser. For TigerVNC, I started di
 
 ![NFS mount check and the contents of the test file](assets/final-nfs-mount.png)
 
-</details>
-
 ### AWS HTTPS and FRP
 
 For task 7, I got the Apache page to load from EC2 over HTTPS. Chrome still marked the connection **Not secure**, so I left this task in progress. I still needed to check the actual hostname and certificate trust in a regular browser session.
 
-<details>
 <summary>Task 7 · Apache page and browser warning</summary>
 
 ![Apache test page on EC2 with Chrome showing Not secure](assets/https-browser-status.png)
-
-</details>
 
 Task 8 took a few tries. I saw `connection refused` first, so I checked the EC2 address and whether `frps` was listening on TCP 7000. The next attempt reached `frps` and reported a token mismatch. After correcting the FRP configuration, I ran this on EC2.
 
@@ -544,7 +533,6 @@ curl http://127.0.0.1:8082
 
 The response was `FRP Tunnel Test Successful`. That was my check that the proxy was forwarding HTTP traffic back to the Ubuntu test service.
 
-<details open>
 <summary>Task 8 · Connection error, token mismatch, and the working tunnel</summary>
 
 ![The first FRP connection attempt returned connection refused](assets/final-frp-connection-refused.png)
@@ -552,8 +540,6 @@ The response was `FRP Tunnel Test Successful`. That was my check that the proxy 
 ![The next attempt reached frps and returned a token mismatch](assets/frp-token-mismatch.png)
 
 ![Curl on EC2 returned FRP Tunnel Test Successful](assets/frp-curl-success.png)
-
-</details>
 
 ### WebDAV
 
