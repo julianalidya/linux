@@ -559,15 +559,12 @@ The response was `FRP Tunnel Test Successful`. That was my check that the proxy 
 
 During prep, I uploaded a text file to my WebDAV share with curl. Apache returned HTTP 201, and a second request read the same file back. I completed the WebDAV task in Week 15.
 
-<details>
 <summary>Task 10 · Upload and read-back check</summary>
 
 ![WebDAV returned HTTP 201 and the follow-up request displayed the uploaded file content](assets/final-webdav-upload.png)
 
-</details>
-
 ## References
 
-- Linux 2 class Telegram export, both HTML pages.
-- [Linux Total course notes shared by the instructor](https://hackmd.io/@GWZ3Y5G0SeyBDB3eXq0Byw/BkB8HF8_p)
-- [Linux course notes from a previous cohort](https://github.com/stereomp3/note/tree/main/linux/111semester01)
+- Linux 2 class Telegram
+- [Linux notes by senior](https://hackmd.io/@GWZ3Y5G0SeyBDB3eXq0Byw/BkB8HF8_p)
+- [Linux notes by senior](https://github.com/stereomp3/note/tree/main/linux/111semester01)
